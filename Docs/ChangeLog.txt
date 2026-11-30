@@ -1,7 +1,11 @@
 Revision History:
 =================
 
-* v0.45 (Oct. 15, 2026)
+* v0.47 (Nov. 30, 2026)
+-----------------------
+- Toc update to support WoW 12.1.7
+
+* v0.46 (Oct. 15, 2026)
 -----------------------
 - Toc update to support WoW 12.1.5
 

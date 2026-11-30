@@ -1,4 +1,7 @@
-﻿local _G = getfenv(0)
+﻿-----------------------------------------------------------------------
+-- Locale for HandyNotes_Argus addon (English)
+-----------------------------------------------------------------------
+local _G = getfenv(0)
 local LibStub = _G.LibStub
 local AceLocale = LibStub:GetLibrary("AceLocale-3.0");
 local L = AceLocale:NewLocale("HandyNotes_Argus", "enUS", true, true);
