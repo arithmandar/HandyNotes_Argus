@@ -1,4 +1,7 @@
-﻿local _G = getfenv(0)
+﻿-----------------------------------------------------------------------
+-- Locale for HandyNotes_Argus addon (Mexican Spanish)
+-----------------------------------------------------------------------
+local _G = getfenv(0)
 local LibStub = _G.LibStub
 local L = LibStub("AceLocale-3.0"):NewLocale("HandyNotes_Argus", "esMX", false)
 

@@ -1,15 +1,11 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Configuration for HandyNotes_Argus addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
 local pairs = _G.pairs
 local table = _G.table
 local wipe = table.wipe
--- Libraries
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
+
 local _, private = ...
 local LibStub = _G.LibStub;
 local addon = LibStub("AceAddon-3.0"):GetAddon(private.addon_name)

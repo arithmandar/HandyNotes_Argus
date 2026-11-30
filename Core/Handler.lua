@@ -1,9 +1,7 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Handler for HandyNotes_Argus addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
--- Libraries
 local string = _G.string
 local format = string.format
 local next, pairs, select = next, pairs, select
@@ -17,9 +15,6 @@ local GetSpellInfo = C_Spell.GetSpellInfo
 local C_TooltipInfo = _G.C_TooltipInfo
 local IsIndoors, IsOutdoors = _G.IsIndoors, _G.IsOutdoors
 
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
 local FOLDER_NAME, private = ...
 
 local LibStub = _G.LibStub

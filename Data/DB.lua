@@ -1,16 +1,11 @@
--- $Id: DB.lua 69 2017-07-02 14:44:27Z arith $
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Database for HandyNotes_Argus addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
 local pairs = _G.pairs
 local string = _G.string
 local format = string.format
--- Libraries
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
+
 local _, private = ...
 local LibStub = _G.LibStub
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name);
